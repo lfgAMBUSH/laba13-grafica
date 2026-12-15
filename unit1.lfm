@@ -1,0 +1,79 @@
+object Form1: TForm1
+  Left = 300
+  Height = 670
+  Top = 160
+  Width = 940
+  Caption = ' '
+  ClientHeight = 670
+  ClientWidth = 940
+  Position = poScreenCenter
+  OnCreate = FormCreate
+  object RadioGroup1: TRadioGroup
+    Left = 12
+    Height = 96
+    Top = 10
+    Width = 250
+    Caption = 'Добавить вершины'
+    Items.Strings = (
+      'Многоугольник'
+      'Окно отсечения'
+    )
+    ItemIndex = 0
+    TabOrder = 0
+  end
+  object Button1: TButton
+    Left = 284
+    Height = 32
+    Top = 29
+    Width = 120
+    Caption = 'Отсечь'
+    OnClick = Button1Click
+    TabOrder = 1
+  end
+  object Button2: TButton
+    Left = 414
+    Height = 32
+    Top = 29
+    Width = 120
+    Caption = 'Закрасить'
+    OnClick = Button2Click
+    TabOrder = 2
+  end
+  object Button3: TButton
+    Left = 544
+    Height = 32
+    Top = 29
+    Width = 120
+    Caption = 'Очистить'
+    OnClick = Button3Click
+    TabOrder = 3
+  end
+  object Button4: TButton
+    Left = 674
+    Height = 32
+    Top = 29
+    Width = 145
+    Caption = 'Цвет заливки'
+    OnClick = Button4Click
+    TabOrder = 4
+  end
+  object Label1: TLabel
+    Left = 14
+    Top = 110
+    Caption = 'Щелкайте по холсту, чтобы добавить вершины. Окно отсечения должно быть выпуклым.'
+  end
+  object Image1: TImage
+    Left = 12
+    Height = 528
+    Top = 131
+    Width = 916
+    Stretch = False
+    Proportional = False
+    OnMouseDown = Image1MouseDown
+  end
+  object ColorDialog1: TColorDialog
+    Color = clYellow
+    Left = 856
+    Top = 25
+  end
+end
